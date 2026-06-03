@@ -1,0 +1,6 @@
+{
+  "name": "Bengali Blog",
+  "description": "A fully functional Node.js + Express backend for a Bengali blog or content publishing system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
